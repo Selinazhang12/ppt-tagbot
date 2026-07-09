@@ -1,0 +1,13 @@
+# Python 忽略清單
+__pycache__/
+*.pyc
+.DS_Store
+
+# 打包產物
+dist/
+build/
+*.spec
+
+# 日誌與設定
+ppt_tagbot.log
+config.json
